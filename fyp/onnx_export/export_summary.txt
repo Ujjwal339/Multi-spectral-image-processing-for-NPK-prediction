@@ -1,8 +1,0 @@
-SOIL NPK CNN ONNX EXPORT SUMMARY
-============================================================
-Checkpoint: /home/ubuntu/Soil_NPK/fyp_env/FINAL_NPK_CNN_v3_4_ALL_FIXES_PIPELINE.pt
-Fold: 1
-
-N: PASS, size=2.906 MB, mean=1.386 ms, median=1.369 ms, p95=1.383 ms, max_abs_error=2.980232239e-08
-P: PASS, size=2.913 MB, mean=1.359 ms, median=1.348 ms, p95=1.419 ms, max_abs_error=0
-K: PASS, size=2.913 MB, mean=1.403 ms, median=1.388 ms, p95=1.467 ms, max_abs_error=1.192092896e-07
