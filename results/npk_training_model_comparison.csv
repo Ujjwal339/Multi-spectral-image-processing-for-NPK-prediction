@@ -1,0 +1,5 @@
+Nutrient,XGBoost_R2,CNN_v3_5_R2
+Nitrogen (N),0.768,0.84
+Phosphorus (P),0.238,0.336
+Potassium (K),0.431,0.336
+Potassium (K) log1p,0.534,0.546
