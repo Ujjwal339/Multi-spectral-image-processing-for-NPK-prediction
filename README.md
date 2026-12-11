@@ -1,6 +1,11 @@
 # Spatial Soil NPK Prediction Using Multispectral Data
 ### A Hybrid Geo-Spectral XGBoost Framework with Edge-Based Deployment Focus
 
+> **Update — Continuation / Final Year Project ([`fyp/`](./fyp/README.md)):**  
+> This repository now includes the continuation of the Minor Project: a hardened **1D CNN (`v3.5`)** training & validation pipeline, **ONNX export** (`npk_{n,p,k}_fold1.onnx`), **PYNQ FPGA & Raspberry Pi** edge deployment (`pi_npk_server.py`, `fpga_npk_live_integration.py`), and **live Streamlit dashboards**. See [`fyp/README.md`](./fyp/README.md) for full details and benchmarks.
+
+---
+
 > End-to-end ML pipeline for predicting soil Nitrogen, Phosphorus, and Potassium from Vis-NIR spectral data  
 > **40,788 samples | 8,443 features | R²=0.950 (N) | Streamlit UI | Kriging Maps | GeoTIFF Export**  
 > EC3201 — Department of ECE, IIIT Manipur (Sem 6)

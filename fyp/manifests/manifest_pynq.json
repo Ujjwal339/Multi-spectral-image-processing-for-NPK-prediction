@@ -1,0 +1,48 @@
+{
+  "role": "pynq",
+  "created": "2026-10-28 04:47:46",
+  "hostname": "pynq",
+  "platform": "Linux-4.19.0-xilinx-v2019.1-armv7l-with-pynqlinux-v2.5-glasgow",
+  "machine": "armv7l",
+  "python": "3.6.5",
+  "board_model": null,
+  "memory_mb": {
+    "MemTotal": 496.7,
+    "MemAvailable": 394.3
+  },
+  "packages": {
+    "numpy": "1.13.3",
+    "scipy": "0.19.1",
+    "scikit-learn": null,
+    "joblib": "1.1.1",
+    "pandas": "0.22.0",
+    "onnxruntime": null,
+    "torch": null,
+    "flask": "1.1.1",
+    "streamlit": null,
+    "pynq": "2.5"
+  },
+  "files": [
+    {
+      "path": "/home/xilinx/jupyter_notebooks/soil_npk/soil_npk.bit",
+      "name": "soil_npk.bit",
+      "size_bytes": 4045692,
+      "sha256": "5424805d87e106d7b78bc5dde1e6c9361b6c02b3ebe69e4cfe26e0af63944591",
+      "mtime": "2026-10-28 01:26:13"
+    },
+    {
+      "path": "/home/xilinx/jupyter_notebooks/soil_npk/soil_npk.hwh",
+      "name": "soil_npk.hwh",
+      "size_bytes": 503507,
+      "sha256": "b6d60d977584bb44a7a31190f95dfd3a7a412fee35fa43889c7dd13b1dfe4d90",
+      "mtime": "2026-10-28 01:26:14"
+    },
+    {
+      "path": "/home/xilinx/jupyter_notebooks/soil_npk/npk_fold1_deployment_bundle.joblib",
+      "name": "npk_fold1_deployment_bundle.joblib",
+      "size_bytes": 48423466,
+      "sha256": "f03a5afba2dcc0a609102ce67e94f5b43758b2d8da02a1904724190e9b5ba9ce",
+      "mtime": "2026-10-27 21:34:36"
+    }
+  ]
+}

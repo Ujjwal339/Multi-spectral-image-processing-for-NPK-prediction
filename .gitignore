@@ -1,0 +1,22 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+fyp_env/
+
+# Large Model Weights & Deployment Bundles (use external storage / release assets)
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.tar.gz
+*.npz
+FINAL_NPK_CNN_v3_4_ALL_FIXES_PIPELINE/
+
+# Lock & Temporary Files
+.~lock.*
+.DS_Store
+*.log
